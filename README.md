@@ -41,3 +41,5 @@ Soy **Pedro Philimon**, estudiante de **Ingeniería en Informática en Duoc UC (
 [LinkedIn](https://www.linkedin.com/in/pedro-philimon/) · [GitHub](https://github.com/pablophdev) · [simplyintel.cl](https://simplyintel.cl)
 
 </div>
+
+[![pablophdev's GitHub stats](https://gitshine.com/card/pablophdev)](https://gitshine.com/stats/pablophdev)
